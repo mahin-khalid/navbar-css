@@ -1,0 +1,111 @@
+\*{
+    padding: 0%;
+    margin: 0%;
+}
+.new{
+    display: flex;
+    background-color: rgb(22, 20, 20);
+    height: 70px;
+    color: white;
+   
+
+}
+.one{
+    list-style: none;
+ position: relative;
+ display: flex;
+gap: 30px;
+ left: 500px;
+top: 10px;
+font-size: 15px;
+ 
+}
+.li1{
+    
+   display: inline;
+   font-family: Arial, Helvetica, sans-serif;
+
+
+  
+}
+.btn{
+    position: absolute;
+    left: 1000px;
+    top: 25px;
+    padding: 9px 30px;
+    border-radius: 20px;
+    background-color: rgb(7, 134, 153);
+    color: white;
+}
+.a{
+    position: absolute;
+   
+    font-family: Arial, Helvetica, sans-serif;
+    left: 40px;
+}
+.new1{
+     display: flex;
+    background-color: rgb(22, 20, 20);
+    height: 70px;
+    color: white;
+   
+}
+
+.b{
+    position: relative;
+    left:930px ;
+   
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two{
+    list-style: none;
+ position: absolute;
+ display: flex;
+gap: 30px;
+ left: 0px;
+top: 110px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+.btn1{
+    position: absolute;
+    left: 300px;
+    top: 110px;
+    padding: 9px 30px;
+    border-radius: 20px;
+    background-color: rgb(7, 134, 153);
+    color: white;
+}
+.new2{
+    display: flex;
+    background-color: rgb(22, 20, 20);
+    height: 70px;
+    color: white;
+   
+
+}
+.three{
+    list-style: none;
+ position: relative;
+ display: flex;
+gap: 30px;
+ left: 450px;
+font-family: Arial, Helvetica, sans-serif;
+ top: 12px;
+ font-size: 15px;
+}
+.btn2{
+    position: absolute;
+    left: 1000px;
+    top: 200px;
+    padding: 9px 30px;
+    border-radius: 20px;
+    background-color: rgb(7, 134, 153);
+    color: white;
+}
+.c{
+    position: relative;
+    left:40px ;
+   
+    font-family: Arial, Helvetica, sans-serif;
+}
